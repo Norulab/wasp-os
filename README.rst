@@ -1,3 +1,18 @@
+.. image:: https://norulab.com/assets/portfolio/norulab-studio.png
+   :width: 160px
+   :alt: Norulab
+   :target: https://norulab.com/
+
+This is Norulab's contribution fork of `wasp-os <https://github.com/wasp-os/wasp-os>`_.
+Our `Papier clock face was merged upstream <https://github.com/wasp-os/wasp-os/pull/564>`_.
+The `Norulab PineTime guide <https://norulab.com/en/watch-faces/#papier-pinetime-wasp-os>`_
+provides the installation and build notes. The clock face was checked in the
+simulator; physical watch testing remains to be done.
+
+`Explore Norulab's Garmin watch faces <https://norulab.com/garmin-watch-faces/>`_.
+
+----
+
 Watch Application System in Python
 ==================================
 
