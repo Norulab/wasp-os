@@ -9,6 +9,13 @@ The `Norulab PineTime guide <https://norulab.com/en/watch-faces/#papier-pinetime
 provides the installation and build notes. The clock face was checked in the
 simulator; physical watch testing remains to be done.
 
+Already running wasp-os 0.4? Use the
+`MPY v5 package for PineTime, Colmi P8 or Senbono K9 <https://norulab.com/en/watch-faces/#papier-wasp-os-v04>`_.
+For the Colmi P8, check for the nRF52832 chip. The P8 Plus uses a different chip.
+
+On a round Wear OS watch, preview the
+`four palettes of the paid Papier edition <https://norulab.com/en/watch-faces/papier-wear-os/>`_.
+
 `Explore Norulab's Garmin watch faces <https://norulab.com/garmin-watch-faces/>`_.
 
 ----
