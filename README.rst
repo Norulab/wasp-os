@@ -1,7 +1,7 @@
 .. image:: https://norulab.com/assets/portfolio/norulab-studio.png
    :width: 160px
    :alt: Norulab
-   :target: https://norulab.com/
+   :target: https://norulab.com/en/watch-faces/
 
 This is Norulab's contribution fork of `wasp-os <https://github.com/wasp-os/wasp-os>`_.
 Our `Papier clock face was merged upstream <https://github.com/wasp-os/wasp-os/pull/564>`_.
@@ -17,6 +17,8 @@ On a round Wear OS watch, preview the
 `four palettes of the paid Papier edition <https://norulab.com/en/watch-faces/papier-wear-os/>`_.
 
 `Explore Norulab's Garmin watch faces <https://norulab.com/garmin-watch-faces/>`_.
+
+`Request a custom watch face from Norulab <https://norulab.com/en/watch-faces/#watch-face-licensing>`_.
 
 ----
 
